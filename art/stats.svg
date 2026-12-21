@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="310" viewBox="0 0 1060 310">
+<title>Public GitHub activity as of December 21, 2026</title>
+<style>
+text{font:21px Arial,sans-serif;fill:#dce7fe}
+.num{font-size:44px;font-weight:bold;fill:#69ffda}
+.cap{font-size:17px;letter-spacing:2px;fill:#aebbd4}
+.bar{transform-origin:left;transform-box:fill-box;animation:grow 1.25s ease-out both}
+@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media(prefers-reduced-motion:reduce){.bar{animation:none}}
+</style>
+<rect width="1060" height="310" rx="22" fill="#0c1523"/>
+<path d="M405 32V278" stroke="#2a3950"/>
+<text x="38" y="48" class="cap">PUBLIC REPOS · DEC 2026</text>
+<text x="38" y="116" class="num">93</text><text x="131" y="112">Repositories</text>
+<text x="38" y="183" class="num">12</text><text x="131" y="179">Pages sites enabled</text>
+<text x="38" y="250" class="num">12</text><text x="131" y="246">Primary languages</text>
+<text x="444" y="48" class="cap">TOP LANGUAGES BY REPOSITORY</text>
+<g transform="translate(444,76)"><text y="14">JavaScript</text><rect x="137" y="0" width="375" height="15" rx="7" fill="#202f45"/><rect class="bar" x="137" y="0" width="375.0" height="15" rx="7" fill="#69ffda"/><text x="570" text-anchor="end" y="14">38</text></g>
+<g transform="translate(444,119)"><text y="14">HTML</text><rect x="137" y="0" width="375" height="15" rx="7" fill="#202f45"/><rect class="bar" x="137" y="0" width="69.1" height="15" rx="7" fill="#82cdff"/><text x="570" text-anchor="end" y="14">7</text></g>
+<g transform="translate(444,162)"><text y="14">Dockerfile</text><rect x="137" y="0" width="375" height="15" rx="7" fill="#202f45"/><rect class="bar" x="137" y="0" width="69.1" height="15" rx="7" fill="#a596ff"/><text x="570" text-anchor="end" y="14">7</text></g>
+<g transform="translate(444,205)"><text y="14">Python</text><rect x="137" y="0" width="375" height="15" rx="7" fill="#202f45"/><rect class="bar" x="137" y="0" width="39.5" height="15" rx="7" fill="#d19cf1"/><text x="570" text-anchor="end" y="14">4</text></g>
+<g transform="translate(444,248)"><text y="14">C#</text><rect x="137" y="0" width="375" height="15" rx="7" fill="#202f45"/><rect class="bar" x="137" y="0" width="29.6" height="15" rx="7" fill="#f7afd5"/><text x="570" text-anchor="end" y="14">3</text></g>
+<text x="444" y="287" style="font-size:17px;fill:#aebbd4">Excludes forks and repos without a detected language.</text>
+</svg>

@@ -1,42 +1,48 @@
-<img align="right" width="23%" src="https://raw.githubusercontent.com/Kishankharvi/portfolio/main/assets/visor.webp" alt="A 3D headset from my portfolio">
+<h1 align="center"><img width="100%" src="./art/intro.svg" alt="Kishan S — VR developer, web designer and full-stack developer"></h1>
 
-# Hi, I’m Kishan S 👋
+<p align="center">
+  <a href="https://kishankharvi.github.io/portfolio/"><img alt="Explore my portfolio" src="https://img.shields.io/badge/Explore_my_portfolio-65F5D2?style=for-the-badge&amp;logo=threedotjs&amp;logoColor=09131C"></a>
+  <a href="https://www.linkedin.com/in/kishan-s702/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-2254A3?style=for-the-badge"></a>
+  <a href="mailto:kishankharvi702@gmail.com"><img alt="Email Kishan" src="https://img.shields.io/badge/Email_me-282442?style=for-the-badge&amp;logo=gmail&amp;logoColor=D6C7FF"></a>
+</p>
 
-**VR developer · Web designer · Full-stack developer**
+I build VR experiences in **Unreal Engine and Unity**, and I design web apps with **React**. I’m drawn to the moment an interface responds to a person, whether that’s a virtual hand matching a gesture or a teammate’s cursor moving through a shared editor.
 
-I build VR experiences in Unity and Unreal Engine, and I design the web apps that go with them. I’m especially interested in how people use their hands in VR and how software can give them feedback without interrupting a movement.
+## Selected work
 
-[Portfolio](https://kishankharvi.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/kishan-s702/) · [Email](mailto:kishankharvi702@gmail.com)
+| Project | What you can do | Built with |
+| :--- | :--- | :--- |
+| [**CodeHive**](https://github.com/Kishankharvi/CodeHive) | Edit code together and follow collaborators’ cursors in real time. | React · Monaco · Node.js |
+| [**AGVR**](https://github.com/Kishankharvi/AGVRSystem) | Practice finger movements on Meta Quest with hand tracking and spoken prompts. | Unity · C# · Meta XR |
+| [**HyperStore**](https://github.com/Kishankharvi/HyperStore) | Browse products, check out, or manage the catalog from an admin interface. | React · Context API |
+| [**CloudShare**](https://github.com/Kishankharvi/CloudShare) | Upload files and share links that expire. | React · Express · AWS S3 |
+| [**3D portfolio**](https://github.com/Kishankharvi/portfolio) | Rotate a virtual headset by dragging it or using the keyboard. | Three.js · JavaScript |
 
-## AGVR · Audio-guided hand exercises
+## Tech stack
 
-How do you practice a pinch in VR when you’re already holding a controller? For AGVR, I used Meta Quest hand tracking so both hands stay free. Spoken prompts guide each exercise while the user watches their virtual fingertips.
+**VR & 3D**  
+<img src="https://skillicons.dev/icons?i=unreal,unity,cs,cpp,threejs,blender" alt="Unreal Engine, Unity, C#, C++, Three.js, Blender">
 
-[![AGVR headset recording showing a hand tracking exercise above a virtual table](https://raw.githubusercontent.com/Kishankharvi/portfolio/main/cover.jpg)](https://kishankharvi.github.io/portfolio/agvr.mp4)
+**Web design & frontend**  
+<img src="https://skillicons.dev/icons?i=react,js,html,css,vite,figma" alt="React, JavaScript, HTML, CSS, Vite, Figma">
 
-[Watch the 16-second demo (silent)](https://kishankharvi.github.io/portfolio/agvr.mp4) · [Read the walkthrough](https://kishankharvi.github.io/portfolio/#agvr)
+**Backend & cloud**  
+<img src="https://skillicons.dev/icons?i=nodejs,express,python,fastapi,mongodb,aws" alt="Node.js, Express, Python, FastAPI, MongoDB, AWS">
 
-I built three connected parts of the experience.
+## GitHub activity
 
-- **[Unity app](https://github.com/Kishankharvi/AGVRSystem)** tracks finger joints with the Meta XR SDK and plays voice prompts offline.
-- **[Session API](https://github.com/Kishankharvi/AGVRbackend)** collects exercise records and uses Python to calculate accuracy trends.
-- **[React dashboard](https://github.com/Kishankharvi/AGVRFrontend)** uses Recharts to compare exercises and show how accuracy changes across sessions.
+[![GitHub statistics and primary languages by repository count](./art/stats.svg)](https://github.com/Kishankharvi?tab=repositories)
 
-## Web design & development
-
-| Project | What I built |
-| --- | --- |
-| [CodeHive](https://github.com/Kishankharvi/CodeHive) | A collaborative coding workspace with a Monaco editor, live cursors and a shared file tree. |
-| [HyperStore](https://github.com/Kishankharvi/HyperStore) | A React storefront with product browsing, cart and checkout flows, plus a separate admin interface for products and users. |
-| [CloudShare](https://github.com/Kishankharvi/CloudShare) | A React and Express app that uploads files to Amazon S3 and creates sharing links that expire. |
-| [Interactive portfolio](https://github.com/Kishankharvi/portfolio) | A Three.js model viewer with drag and keyboard controls, reduced motion support and static previews for browsers without WebGL. |
-
-## Tools I use
-
-**VR & 3D** &nbsp; Unreal Engine · C++ · Blueprints · Unity · C# · Meta XR · Three.js  
-**Web** &nbsp; React · JavaScript · HTML · CSS · Vite · Recharts  
-**Backend & data** &nbsp; Python · FastAPI · Node.js · Express · MongoDB · MySQL · AWS
+<p align="center">
+  <a href="https://github.com/Kishankharvi?tab=followers"><img src="https://img.shields.io/github/followers/Kishankharvi?label=Followers&amp;style=flat-square&amp;color=65f5d2&amp;labelColor=132235" alt="GitHub followers"></a>
+  <a href="https://github.com/Kishankharvi?tab=repositories"><img src="https://img.shields.io/github/stars/Kishankharvi?affiliations=OWNER&amp;style=flat-square&amp;label=Stars&amp;color=b7a0ff&amp;labelColor=132235" alt="Stars received"></a>
+</p>
 
 ---
 
-**Get in touch** &nbsp; [kishankharvi702@gmail.com](mailto:kishankharvi702@gmail.com) · [LinkedIn](https://www.linkedin.com/in/kishan-s702/) · [Instagram](https://www.instagram.com/kishan_maravanthe/) · [X](https://x.com/KishanKharvi2)
+<p align="center">
+  <strong>Have a VR or web project in mind?</strong><br>
+  <a href="mailto:kishankharvi702@gmail.com">kishankharvi702@gmail.com</a> &nbsp; · &nbsp;
+  <a href="https://www.instagram.com/kishan_maravanthe/">Instagram</a> &nbsp; · &nbsp;
+  <a href="https://x.com/KishanKharvi2">X</a>
+</p>
